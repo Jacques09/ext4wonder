@@ -2,6 +2,8 @@
 
 Status: proposed, not implemented.
 
+![Proposed architecture](../assets/architecture.svg)
+
 ```mermaid
 flowchart TD
     CLI["C# CLI / Spectre.Console"] --> Core["Recovery orchestration"]
