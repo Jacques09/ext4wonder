@@ -1,3 +1,5 @@
+![ext4wonder — Recover what was lost](docs/assets/logo.svg)
+
 # ext4wonder
 
 **Recover what was lost.**
@@ -13,6 +15,14 @@ Recover deleted files and directories with their original names and structure wh
 The motivation is a real-world accidental source-directory deletion: journal-based recovery on a modern encrypted EXT4 volume recovered tracked and some local-only files, but other contents required validation. A successful command is not proof of complete recovery.
 
 ## Planned experience
+
+![Interactive recovery wizard](docs/assets/console-wizard.svg)
+
+![Recovery progress](docs/assets/console-recovery.svg)
+
+![Recovery results](docs/assets/console-results.svg)
+
+*Visual concepts only; not screenshots of implemented functionality.*
 
 ```text
  ext4wonder · Recover what was lost.
