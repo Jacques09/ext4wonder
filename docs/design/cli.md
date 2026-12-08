@@ -2,6 +2,12 @@
 
 Status: mockups and proposed contract only.
 
+![Recovery wizard](../assets/console-wizard.svg)
+
+![Recovery progress](../assets/console-recovery.svg)
+
+![Recovery results](../assets/console-results.svg)
+
 ```text
 ╭─ ext4wonder ───────────────────────────────────────╮
 │ Recover what was lost.                             │
